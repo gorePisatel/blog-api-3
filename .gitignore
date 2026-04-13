@@ -1,2 +1,18 @@
 # virtual enviroment files
 .venv/
+venv/
+.venv
+venv
+*/venv
+*/.venv
+
+# Python bytecode
+*/__pycache__/
+*.py[cod]
+
+# env
+.env
+
+# django stuff:
+db.sqlite3
+*.log
